@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Mater Christi Nursery & Basic School, Onala, Afao Road, Ado-Ekiti. Nursery and primary education for ages 2 to 10, with day and boarding options. Admissions open.">
+<meta name="theme-color" content="#0b2f66">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mater Christi Nursery &amp; Basic School">
+<meta property="og:description" content="Mater Christi Nursery & Basic School, Onala, Afao Road, Ado-Ekiti. Nursery and primary education for ages 2 to 10, with day and boarding options. Admissions open.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>Mater Christi Nursery & Basic School</title>
+<style>
+:root{--g:#0b2f66;--g2:#1550a8;--gold:#e0a526;--bg:#ffffff;--card:#fff;--tx:#1c2837;--mut:#5a6a7c;--ln:#e2e8f0;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--tx);font:15px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+h1,h2,h3,.logo b{font-family:Georgia,"Times New Roman",serif}
+a{color:inherit;text-decoration:none}
+.w{max-width:1100px;margin:0 auto;padding:0 20px}
+.top{background:var(--g);color:#fff;font-size:12px}
+.top .w{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:8px 20px}
+.top span{margin-right:16px;display:inline-block}
+.pill{background:var(--gold);color:#222;padding:2px 10px;border-radius:3px;font-weight:600}
+nav{background:var(--card);border-bottom:1px solid var(--ln);position:sticky;top:env(safe-area-inset-top,0px);z-index:20}
+nav .w{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px}
+.crest{width:42px;height:46px;background:var(--g);color:var(--gold);display:grid;place-items:center;border-radius:6px 6px 22px 22px;border:2px solid var(--gold);font:700 20px Georgia,serif}
+.logo b{font-size:19px;color:var(--g);display:block;line-height:1.1;letter-spacing:.5px}
+.logo small{font-size:11px;color:var(--mut);letter-spacing:1px}
+.links{display:flex;gap:22px;font-size:13px;font-weight:600}
+.links a{padding:6px 0;border-bottom:2px solid transparent}
+.links a:hover,.links a.on{border-color:var(--g)}
+.burger{display:none;background:none;border:1px solid var(--ln);border-radius:6px;padding:6px 10px;font-size:18px;color:var(--tx)}
+.hero{position:relative;min-height:440px;color:#fff;background:#0b2f66;display:flex;align-items:center;padding:60px 0 110px;overflow:hidden}
+.hero:after{display:none;content:"";position:absolute;right:-60px;bottom:-40px;width:380px;height:300px;background:rgba(255,255,255,.13);border-radius:12px 12px 0 0;box-shadow:-120px 40px 0 rgba(255,255,255,.08)}
+.hero .w{position:relative;z-index:2}
+.hero-slides{position:absolute;inset:0;z-index:0}
+.hero-slide{position:absolute;inset:0;background:center 40%/cover no-repeat;opacity:0;transform:scale(1);animation:heroshow 35s linear infinite}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(5,20,50,.85),rgba(5,20,50,.3))}
+@keyframes heroshow{0%{opacity:0;transform:scale(1)}4%{opacity:1}14.3%{opacity:1}18.3%{opacity:0}100%{opacity:0;transform:scale(1.08)}}
+@media (prefers-reduced-motion:reduce){.hero-slide{animation:none}.hero-slide:first-child{opacity:1}}
+.hero h1{font-size:clamp(32px,6vw,50px);line-height:1.15;margin-bottom:14px}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero p{max-width:460px;opacity:.92;margin-bottom:24px}
+.btn{display:inline-block;padding:11px 20px;border-radius:4px;font-size:12.5px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;border:1.5px solid #fff;color:#fff;margin:0 8px 8px 0}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#222}
+.btn.dk{background:var(--g);border-color:var(--g)}
+.strip{margin:-62px auto 0;position:relative;z-index:5;background:var(--card);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.14);display:grid;grid-template-columns:repeat(5,1fr);padding:18px 10px}
+.strip div{padding:6px 14px;border-right:1px solid var(--ln);font-size:12px;color:var(--mut);display:flex;gap:10px;align-items:flex-start}
+.strip div:last-child{border:0}
+.strip b{display:block;color:var(--g);font-size:13px}
+.ic{font-size:24px;line-height:1}
+section{padding:34px 0}
+.eyebrow{color:var(--gold);font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+h2{color:var(--g);font-size:26px;margin:4px 0 14px}
+.two{display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:center}
+.ph{border-radius:10px;min-height:230px;background:linear-gradient(160deg,#cddcf0,#8fb0d9);position:relative;overflow:hidden;display:grid;place-items:center;font-size:64px}
+.stats{display:flex;gap:26px;margin:18px 0;flex-wrap:wrap}
+.stats div{font-size:11px;color:var(--mut)}
+.stats b{display:block;font:700 22px Georgia,serif;color:var(--tx)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.c{background:var(--card);border:1px solid var(--ln);border-radius:8px;padding:18px 14px;text-align:center;box-shadow:0 3px 10px rgba(0,0,0,.05)}
+.c h3{font-size:14px;margin:8px 0 6px;color:var(--g)}
+.c p{font-size:12px;color:var(--mut)}
+.cards.sub{grid-template-columns:repeat(3,1fr);margin-top:14px}
+.growth{display:grid;grid-template-columns:2fr 1fr;gap:24px;align-items:center}
+.circle{width:230px;height:230px;border-radius:50%;border:4px solid var(--gold);background:linear-gradient(150deg,#e8c27b,#c97b63);display:grid;place-items:center;font-size:80px;margin:auto;position:relative}
+.circle span{position:absolute;bottom:-18px;background:var(--g);color:#fff;font:italic 17px Georgia,serif;padding:8px 18px;border-radius:6px;white-space:nowrap;text-align:center;line-height:1.3}
+.circle span small{display:block;font:11px system-ui;color:#cfdcf1}
+.fac{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:6px}
+.f{background:var(--card);border:1px solid var(--ln);border-radius:8px;overflow:hidden;box-shadow:0 3px 10px rgba(0,0,0,.05)}
+.f .ph{min-height:140px;border-radius:0;font-size:42px}
+.f div:last-child{padding:12px 14px 16px}
+.f h3{font-size:14px;color:var(--g)}
+.f p{font-size:12px;color:var(--mut)}
+.row{display:flex;justify-content:space-between;align-items:end;gap:10px;flex-wrap:wrap}
+.btn.o{border-color:var(--g);color:var(--g);background:transparent;margin:0}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.gal .ph{min-height:200px;border-radius:6px}
+.gal-wrap{display:grid;gap:10px;margin-top:8px}
+.gal-row{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+.gal-track{display:flex;gap:10px;width:max-content;animation:galmove 50s linear infinite}
+.gal-row.rev .gal-track{animation-direction:reverse}
+.gal-row:hover .gal-track{animation-play-state:paused}
+.gt{position:relative;flex:0 0 300px;height:210px;border-radius:8px;background:#0b2f66 center/cover no-repeat;overflow:hidden}
+.gt span{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 9px;color:#fff;font-size:12px;font-weight:700;letter-spacing:.5px;background:linear-gradient(transparent,rgba(5,20,50,.8))}
+@keyframes galmove{to{transform:translateX(calc(-50% - 5px))}}
+@media (max-width:520px){.gt{flex-basis:230px;height:170px}}
+@media (prefers-reduced-motion:reduce){.gal-row{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.gal-track{animation:none}.gt[aria-hidden="true"]{display:none}}
+.news-view{overflow:hidden;margin-top:6px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.news-track{display:flex;gap:14px;width:max-content;padding:6px 0 10px;animation:newsmove 45s linear infinite}
+.news-view:hover .news-track,.news-view:focus-within .news-track{animation-play-state:paused}
+.n{flex:0 0 280px;min-width:0;background:var(--card);border:1px solid var(--ln);border-radius:8px;padding:16px 18px;box-shadow:0 3px 10px rgba(0,0,0,.05)}
+.n small{display:inline-block;background:var(--g);color:#fff;font-size:10.5px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:2px 8px;border-radius:3px}
+.n h3{font-size:15px;color:var(--g);margin:10px 0 6px}
+.n p{font-size:12.5px;color:var(--mut)}
+@keyframes newsmove{to{transform:translateX(calc(-50% - 7px))}}
+@media (prefers-reduced-motion:reduce){.news-view{overflow-x:auto;-webkit-mask-image:none;mask-image:none}.news-track{animation:none}.n[aria-hidden="true"]{display:none}}
+.cta{background:var(--g);color:#fff;border-radius:8px;padding:26px 30px;display:flex;align-items:center;gap:26px;flex-wrap:wrap;justify-content:space-between;margin:20px 0 34px}
+.cta h2{color:var(--gold);margin:0;font-size:24px}
+.cta p{color:#d6e2f3;border-left:1px solid rgba(255,255,255,.3);padding-left:26px;max-width:330px}
+footer{background:var(--g);color:#d6e2f3;font-size:12.5px;padding-top:36px}
+footer .g{display:grid;grid-template-columns:1.4fr 1fr 1.2fr 1.4fr;gap:28px;padding-bottom:28px}
+footer h4{color:#fff;font-size:11px;letter-spacing:1.5px;margin-bottom:10px;text-transform:uppercase}
+footer li{list-style:none;margin-bottom:6px}
+footer ul{padding:0}
+footer .logo b{color:#fff}
+footer .logo small{color:#b6c8e3}
+.copy{border-top:1px solid rgba(255,255,255,.15);padding:14px 0 18px;font-size:11.5px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:6px}
+.tm{background:var(--card);border:1px solid var(--ln);border-radius:8px;padding:22px 14px;text-align:center;box-shadow:0 3px 10px rgba(0,0,0,.05);min-width:0}
+.tm .av{width:104px;height:104px;border-radius:50%;margin:0 auto 12px;border:2px dashed var(--gold);display:grid;place-items:center;font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--mut);background:#eef3fb}
+.tm h3{font-size:15px;color:var(--g)}
+.tm .rl{font-size:12px;color:var(--gold);font-weight:700;letter-spacing:.5px;text-transform:uppercase;margin:2px 0 6px}
+.tm p{font-size:12px;color:var(--mut)}
+.tq{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:6px}
+.q{position:relative;background:var(--card);border:1px solid var(--ln);border-radius:8px;padding:22px 18px 18px;box-shadow:0 3px 10px rgba(0,0,0,.05);min-width:0}
+.q:before{content:"\201C";font:700 48px/1 Georgia,serif;color:var(--gold);display:block;height:26px}
+.q p{font-size:13.5px;color:var(--tx);margin-bottom:12px}
+.q b{display:block;font-size:12.5px;color:var(--g)}
+.q small{font-size:11.5px;color:var(--mut)}
+.q .tag{position:absolute;top:12px;right:12px;font-size:10px;font-weight:700;letter-spacing:1px;background:#fff7e0;color:#6b4e00;padding:2px 8px;border-radius:3px}
+@media (max-width:900px){.team{grid-template-columns:1fr 1fr}.tq{grid-template-columns:1fr}}
+@media (max-width:520px){.team{grid-template-columns:1fr}}
+.enq{display:grid;grid-template-columns:1fr 1.2fr;gap:34px;align-items:start;background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:30px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.enq>*{min-width:0}
+.enq ul{padding:0;margin-top:14px}.enq li{list-style:none;margin-bottom:8px;color:var(--mut)}
+.enq .fg{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.enq label{display:block;font-size:12px;font-weight:600;margin:12px 0 4px}
+.enq input,.enq select,.enq textarea{width:100%;padding:11px 12px;border:1px solid var(--ln);border-radius:6px;font:inherit;background:var(--card);color:var(--tx)}
+.enq textarea{min-height:84px;resize:vertical}
+.enq input:focus,.enq select:focus,.enq textarea:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.enq .full{grid-column:1/-1}
+.enq .btn{display:block;width:100%;margin:18px 0 0;text-align:center;background:#1f9d55;border-color:#1f9d55;color:#fff}
+.enq .err{display:none;margin-top:12px;padding:10px 12px;border-radius:6px;background:#fff7e0;color:#6b4e00;font-size:12.5px}
+.enq .small{font-size:12px;color:var(--mut);margin-top:10px}
+@media (max-width:900px){.enq{grid-template-columns:1fr;padding:22px}}
+@media (max-width:520px){.enq .fg{grid-template-columns:1fr}}
+.lg{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;background:var(--card);border:1px solid var(--ln);border-radius:10px;padding:30px;box-shadow:0 10px 30px rgba(0,0,0,.08)}
+.tabs{display:flex;gap:6px;margin-bottom:16px;background:#e9f0f9;padding:4px;border-radius:8px}
+.tabs button{flex:1;border:0;background:transparent;padding:10px;border-radius:6px;font:600 13px system-ui;color:var(--g);cursor:pointer}
+.tabs button.on{background:var(--g);color:#fff}
+.lg label{display:block;font-size:12px;font-weight:600;margin:12px 0 4px}
+.lg input{width:100%;padding:11px 12px;border:1px solid var(--ln);border-radius:6px;font:inherit;background:#fff;color:var(--tx)}
+.lg input:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.lg .btn{width:100%;margin:18px 0 0;text-align:center;cursor:pointer}
+.lg .note{font-size:12.5px;margin-top:12px;padding:10px 12px;border-radius:6px;background:#fff7e0;color:#6b4e00;display:none}
+.lg .fl{display:flex;justify-content:space-between;font-size:12px;margin-top:10px;color:var(--mut)}
+.lg ul{padding:0;margin-top:14px}.lg li{list-style:none;margin-bottom:8px;color:var(--mut)}
+@media (max-width:900px){
+.lg{grid-template-columns:1fr;padding:22px}
+.links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--card);flex-direction:column;padding:12px 20px;gap:10px;border-bottom:1px solid var(--ln)}
+.links.open{display:flex}
+.burger{display:block}
+.strip{grid-template-columns:1fr 1fr;gap:8px 0}
+.strip div:nth-child(2n){border:0}
+.two,.growth{grid-template-columns:1fr}
+.cards,.fac{grid-template-columns:1fr 1fr}
+.gal{grid-template-columns:repeat(3,1fr)}
+footer .g{grid-template-columns:1fr 1fr}
+.cta p{border:0;padding:0}
+.growth .circle{margin-bottom:24px}
+}
+@media (max-width:520px){.cards,.fac,.cards.sub{grid-template-columns:1fr}.gal{grid-template-columns:1fr 1fr}.strip{grid-template-columns:1fr}.strip div{border:0}footer .g{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<nav><div class="w">
+<a class="logo" href="#home"><div class="crest">MC</div><div><b>MATER CHRISTI</b><small>NURSERY &amp; BASIC SCHOOL</small></div></a>
+<div class="links" id="lk"><a class="on" href="#home">HOME</a><a href="#about">ABOUT US</a><a href="#academics">ACADEMICS</a><a href="#facilities">FACILITIES</a><a href="#admissions">ADMISSIONS</a><a href="#life">GALLERY</a><a href="#news">NEWS</a><a href="#contact">CONTACT US</a><a href="#login">LOGIN</a></div>
+<button class="burger" id="burger" aria-label="Menu" aria-controls="lk">☰</button>
+</div></nav>
+
+<header class="hero" id="home"><div class="hero-slides" aria-hidden="true"><div class="hero-slide" style="background-image:url(img/school.jpg);animation-delay:0s"></div><div class="hero-slide" style="background-image:url(img/building.jpg);animation-delay:7s"></div><div class="hero-slide" style="background-image:url(img/classroom.jpg);animation-delay:14s"></div><div class="hero-slide" style="background-image:url(img/football.jpg);animation-delay:21s"></div><div class="hero-slide" style="background-image:url(img/music.jpg);animation-delay:28s"></div></div><div class="w">
+<h1>Nurturing Little Minds,<br><em>Building Bright Futures</em></h1>
+<p>At Mater Christi Nursery &amp; Basic School, we nurture young children aged 2 to 10 with strong values, caring teachers and a love for learning.</p>
+<a class="btn gold" href="#admissions">Admission Open →</a><a class="btn" href="#facilities">Explore Campus →</a>
+</div></header>
+
+<div class="w"><div class="strip">
+<div><span class="ic">🖥️</span><span><b>Bright Classrooms</b>Safe spaces for<br>young learners</span></div>
+<div><span class="ic">👩‍🏫</span><span><b>Caring Teachers</b>Dedicated staff<br>who inspire</span></div>
+<div><span class="ic">🍲</span><span><b>Daily Balanced Meal</b>Healthy food<br>for every pupil</span></div>
+<div><span class="ic">🌱</span><span><b>Holistic Growth</b>Mind · Body · Values<br>Balanced growth</span></div>
+<div><span class="ic">♟️</span><span><b>Chess &amp; Activities</b>Sharpening minds<br>through play</span></div>
+</div></div>
+
+<section id="about"><div class="w two">
+<div class="ph" style="min-height:260px;background:url(img/building.jpg) center 55%/cover no-repeat" role="img" aria-label="Mater Christi Nursery and Primary School building and entrance"></div>
+<div>
+<div class="eyebrow">Welcome to</div><h2>Mater Christi Nursery &amp; Basic School</h2>
+<p style="color:var(--mut)">Established on 20 September 2010 with fourteen pioneer pupils and four staff, Mater Christi is a nursery and primary school in Onala, Ado-Ekiti, offering both boarding and day options. We build confident, caring and responsible children in a warm, faith-inspired environment.</p>
+<div class="stats"><div><b>2010</b>Established</div><div><b>2–10</b>Pupils’ Age Range</div><div><b>14</b>Pioneer Pupils</div><div><b>Daily</b>Balanced Meal</div></div>
+<a class="btn dk" href="#contact">Read More About Us →</a>
+</div></div></section>
+
+<section id="academics"><div class="w growth">
+<div><div class="eyebrow">Academics</div><h2>Explore. Learn. Excel.</h2>
+<div class="cards">
+<div class="c"><div class="ic">📖</div><h3>Nursery &amp; Primary</h3><p>A complete early-years and basic education for ages 2 to 10.</p></div>
+<div class="c"><div class="ic">🎓</div><h3>Caring Teachers</h3><p>Staff who mentor and bring out the best in every child.</p></div>
+<div class="c"><div class="ic">💡</div><h3>Learning Through Play</h3><p>Activity-based learning that keeps curiosity alive.</p></div>
+<div class="c"><div class="ic">🏆</div><h3>Chess &amp; Co-curricular</h3><p>Chess and other activities for all-round development.</p></div>
+</div>
+<div class="cards sub">
+<div class="c"><div class="ic">🎶</div><h3>Music</h3><p>Singing, rhythm and instruments that build confidence and creativity.</p></div>
+<div class="c"><div class="ic">💻</div><h3>Computer</h3><p>Early computer skills taught step by step, at each pupil's level.</p></div>
+<div class="c"><div class="ic">🧶</div><h3>Knitting</h3><p>Hands-on craft that builds patience, focus and fine motor skills.</p></div>
+</div></div>
+<div class="circle" style="background:url(img/pupil.jpg) 45% 22%/cover no-repeat" role="img" aria-label="Smiling Mater Christi pupil"><span>Holistic Growth<small>Mind · Body · Values</small></span></div>
+</div></section>
+
+<section id="team"><div class="w">
+<div class="eyebrow">Our Team</div><h2>Meet the People Who Teach and Care</h2>
+<div class="team"><div class="tm"><div class="av">Photo</div><h3>Name to be added</h3><div class="rl">Proprietress</div><p>Welcome message and school vision.</p></div><div class="tm"><div class="av">Photo</div><h3>Name to be added</h3><div class="rl">Head Teacher</div><p>Leads teaching, learning and discipline.</p></div><div class="tm"><div class="av">Photo</div><h3>Name to be added</h3><div class="rl">Class Teachers</div><p>Caring staff for nursery and primary classes.</p></div><div class="tm"><div class="av">Photo</div><h3>Name to be added</h3><div class="rl">Boarding Matron</div><p>Looks after boarders day and night.</p></div></div>
+</div></section>
+
+<section id="facilities"><div class="w">
+<div class="eyebrow">Facilities</div><h2>A Safe, Nurturing Campus</h2>
+<div class="fac">
+<div class="f"><div class="ph" style="background:url(img/classroom.jpg) center 60%/cover no-repeat" role="img" aria-label="Pupils learning in a bright classroom"></div><div><h3>Bright Classrooms</h3><p>Comfortable, child-friendly rooms for nursery and primary pupils.</p></div></div>
+<div class="f"><div class="ph" style="background:url(img/meal.jpg) center 55%/cover no-repeat" role="img" aria-label="Pupils enjoying their daily balanced meal"></div><div><h3>Daily Balanced Meal</h3><p>A nutritious meal served to pupils every school day.</p></div></div>
+<div class="f"><div class="ph" style="background:url(img/chessclub.jpg) center 55%/cover no-repeat" role="img" aria-label="Pupils playing chess in the chess club"></div><div><h3>Chess Corner</h3><p>Chess activities that build focus, patience and strategy.</p></div></div>
+<div class="f"><div class="ph" style="background:url(img/dorm.jpg) center 55%/cover no-repeat" role="img" aria-label="A matron caring for a pupil in the boarding dormitory"></div><div><h3>Boarding &amp; Day</h3><p>Flexible options for families, with care and supervision.</p></div></div>
+</div></div></section>
+
+<section id="life"><div class="w">
+<div class="row"><div><div class="eyebrow">Pupil Life</div><h2>Learning Beyond Classrooms</h2></div><a class="btn o" href="#contact">View Gallery →</a></div>
+<div class="gal-wrap"><div class="gal-row "><div class="gal-track"><div class="gt" style="background-image:url(img/football.jpg)" role="img" aria-label="Football"><span>Football</span></div><div class="gt" style="background-image:url(img/music.jpg)" role="img" aria-label="Music class"><span>Music class</span></div><div class="gt" style="background-image:url(img/computer.jpg)" role="img" aria-label="Computer lab"><span>Computer lab</span></div><div class="gt" style="background-image:url(img/knitting.jpg)" role="img" aria-label="Knitting"><span>Knitting</span></div><div class="gt" style="background-image:url(img/chess.jpg)" role="img" aria-label="Chess"><span>Chess</span></div><div class="gt" style="background-image:url(img/drill.jpg)" role="img" aria-label="Morning drill"><span>Morning drill</span></div><div class="gt" style="background-image:url(img/football.jpg)" aria-hidden="true"><span>Football</span></div><div class="gt" style="background-image:url(img/music.jpg)" aria-hidden="true"><span>Music class</span></div><div class="gt" style="background-image:url(img/computer.jpg)" aria-hidden="true"><span>Computer lab</span></div><div class="gt" style="background-image:url(img/knitting.jpg)" aria-hidden="true"><span>Knitting</span></div><div class="gt" style="background-image:url(img/chess.jpg)" aria-hidden="true"><span>Chess</span></div><div class="gt" style="background-image:url(img/drill.jpg)" aria-hidden="true"><span>Morning drill</span></div></div></div><div class="gal-row rev"><div class="gal-track"><div class="gt" style="background-image:url(img/knitting.jpg)" role="img" aria-label="Knitting"><span>Knitting</span></div><div class="gt" style="background-image:url(img/chess.jpg)" role="img" aria-label="Chess"><span>Chess</span></div><div class="gt" style="background-image:url(img/drill.jpg)" role="img" aria-label="Morning drill"><span>Morning drill</span></div><div class="gt" style="background-image:url(img/football.jpg)" role="img" aria-label="Football"><span>Football</span></div><div class="gt" style="background-image:url(img/music.jpg)" role="img" aria-label="Music class"><span>Music class</span></div><div class="gt" style="background-image:url(img/computer.jpg)" role="img" aria-label="Computer lab"><span>Computer lab</span></div><div class="gt" style="background-image:url(img/knitting.jpg)" aria-hidden="true"><span>Knitting</span></div><div class="gt" style="background-image:url(img/chess.jpg)" aria-hidden="true"><span>Chess</span></div><div class="gt" style="background-image:url(img/drill.jpg)" aria-hidden="true"><span>Morning drill</span></div><div class="gt" style="background-image:url(img/football.jpg)" aria-hidden="true"><span>Football</span></div><div class="gt" style="background-image:url(img/music.jpg)" aria-hidden="true"><span>Music class</span></div><div class="gt" style="background-image:url(img/computer.jpg)" aria-hidden="true"><span>Computer lab</span></div></div></div></div>
+</div></section>
+
+<section id="parents"><div class="w">
+<div class="eyebrow">Parents Say</div><h2>What Parents Say About Us</h2>
+<div class="tq"><div class="q"><span class="tag">SAMPLE</span><p>Replace this with a real parent's own words about the school. Keep it short and honest.</p><b>Parent's name</b><small>Parent of a Nursery or Primary pupil</small></div><div class="q"><span class="tag">SAMPLE</span><p>Replace this with a real parent's own words about the school. Keep it short and honest.</p><b>Parent's name</b><small>Parent of a Nursery or Primary pupil</small></div><div class="q"><span class="tag">SAMPLE</span><p>Replace this with a real parent's own words about the school. Keep it short and honest.</p><b>Parent's name</b><small>Parent of a Nursery or Primary pupil</small></div></div>
+</div></section>
+
+<section id="news"><div class="w">
+<div class="eyebrow">News &amp; Updates</div><h2>What's Happening at Mater Christi</h2>
+<div class="news-view"><div class="news-track">
+<div class="n"><small>Admission</small><h3>Admissions are open</h3><p>Admissions are open for the new academic session. Admission fee: ₦5,000. Call the school office to enquire.</p></div>
+<div class="n"><small>Curriculum</small><h3>Music, Computer and Knitting</h3><p>Music, computer and knitting are now part of what our pupils learn.</p></div>
+<div class="n"><small>Activities</small><h3>Chess for every pupil</h3><p>Chess activities build focus, patience and strategy.</p></div>
+<div class="n"><small>Meals</small><h3>Daily balanced meal</h3><p>A nutritious meal is served to pupils every school day.</p></div>
+<div class="n"><small>Boarding</small><h3>Boarding and day places</h3><p>Flexible options for families, with care and supervision.</p></div>
+<div class="n"><small>Contact</small><h3>Visit or call us</h3><p>Onala, Afao Road, Ado-Ekiti. +234 916 410 8484 or 0708 634 6809.</p></div>
+<div class="n" aria-hidden="true"><small>Admission</small><h3>Admissions are open</h3><p>Admissions are open for the new academic session. Admission fee: ₦5,000. Call the school office to enquire.</p></div>
+<div class="n" aria-hidden="true"><small>Curriculum</small><h3>Music, Computer and Knitting</h3><p>Music, computer and knitting are now part of what our pupils learn.</p></div>
+<div class="n" aria-hidden="true"><small>Activities</small><h3>Chess for every pupil</h3><p>Chess activities build focus, patience and strategy.</p></div>
+<div class="n" aria-hidden="true"><small>Meals</small><h3>Daily balanced meal</h3><p>A nutritious meal is served to pupils every school day.</p></div>
+<div class="n" aria-hidden="true"><small>Boarding</small><h3>Boarding and day places</h3><p>Flexible options for families, with care and supervision.</p></div>
+<div class="n" aria-hidden="true"><small>Contact</small><h3>Visit or call us</h3><p>Onala, Afao Road, Ado-Ekiti. +234 916 410 8484 or 0708 634 6809.</p></div>
+</div></div>
+</div></section>
+
+<div class="w" id="admissions"><div class="cta">
+<h2>Admissions Open<br>for the New Academic Session</h2>
+<p>Give your child the best start for a bright tomorrow. Admission fee: ₦5,000.</p>
+<a class="btn gold" href="#enquire" style="margin:0">Enquire Now →</a>
+</div></div>
+
+<section id="enquire"><div class="w"><div class="enq">
+<div><div class="eyebrow">Enquiry</div><h2>Book a Visit or Enquire</h2>
+<p style="color:var(--mut)">Tell us about your child and we will reply on WhatsApp with admission details and a time to visit the school.</p>
+<ul><li>💰 Admission fee: ₦5,000</li><li>🎒 Nursery and primary, ages 2 to 10</li><li>🛏️ Day and boarding places</li><li>📞 +234 916 410 8484 · 0708 634 6809</li></ul></div>
+<form id="enqform" novalidate><div class="fg">
+<div class="full"><label for="eq-name">Your name</label><input id="eq-name" autocomplete="name" placeholder="Parent or guardian's name"></div>
+<div><label for="eq-phone">Your phone number</label><input id="eq-phone" type="tel" autocomplete="tel" placeholder="e.g. 0803 000 0000"></div>
+<div><label for="eq-child">Child's name</label><input id="eq-child" placeholder="Optional"></div>
+<div><label for="eq-age">Child's age</label><select id="eq-age"><option value="">Select age</option><option>2 years</option><option>3 years</option><option>4 years</option><option>5 years</option><option>6 years</option><option>7 years</option><option>8 years</option><option>9 years</option><option>10 years</option></select></div>
+<div><label for="eq-type">Day or boarding</label><select id="eq-type"><option>Day</option><option>Boarding</option><option>Not sure yet</option></select></div>
+<div class="full"><label for="eq-msg">Message</label><textarea id="eq-msg" placeholder="Optional: questions, preferred visit day, class you want"></textarea></div>
+</div>
+<a class="btn" id="eqsend" href="https://wa.me/2349164108484" target="_blank" rel="noopener">Send on WhatsApp →</a>
+<div class="err" id="eqerr"></div>
+<p class="small">This opens WhatsApp with your message ready to send. Nothing is sent until you press send there.</p>
+</form></div></div></section>
+
+<section id="login"><div class="w"><div class="lg">
+<div><div class="eyebrow">Portal</div><h2>Staff &amp; Student Login</h2>
+<p style="color:var(--mut)">Sign in to access your Mater Christi school portal.</p>
+<ul><li>📋 Staff: class lists, attendance and results</li><li>🎒 Students: timetable, assignments and report cards</li><li>🔒 Use the ID and password issued by the school</li></ul></div>
+<div>
+<div class="tabs"><button type="button" class="on" data-r="staff">Staff</button><button type="button" data-r="student">Student</button></div>
+<div id="lgform"><label id="idl" for="uid">Staff ID or Email</label><input id="uid" autocomplete="username" placeholder="Enter your Staff ID">
+<label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password" placeholder="Enter your password">
+<div class="fl"><label style="margin:0;font-weight:400"><input type="checkbox" style="width:auto" id="sp"> Show password</label><a href="tel:+2349164108484">Forgot password?</a></div>
+<button type="button" class="btn dk" id="lgbtn">Login →</button>
+<div class="note" id="lgnote"></div></div>
+</div></div></div></section>
+<footer id="contact"><div class="w">
+<div class="g">
+<div><div class="logo"><div class="crest">MC</div><div><b>MATER CHRISTI</b><small>NURSERY &amp; BASIC SCHOOL</small></div></div><p style="margin-top:12px">Nurturing young minds with strong values, academic excellence and holistic development.</p></div>
+<div><h4>Quick Links</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#academics">Academics</a></li><li><a href="#facilities">Facilities</a></li><li><a href="#admissions">Admissions</a></li></ul></div>
+<div><h4>Information</h4><ul><li>Established 20 September 2010</li><li>Nursery &amp; Primary (ages 2–10)</li><li>Boarding &amp; Day</li><li>Admission fee: ₦5,000</li></ul></div>
+<div><h4>Contact Us</h4><ul><li>📍 P.O. Box 232, Onala, Afao Road, Ado-Ekiti</li><li>📞 <a href="tel:+2349164108484">+234 916 410 8484</a></li><li>📞 <a href="tel:+2347086346809">0708 634 6809</a></li></ul></div>
+</div>
+<div class="copy"><span>© 2026 Mater Christi Nursery &amp; Basic School. All Rights Reserved.</span><span>Privacy Policy · Terms &amp; Conditions</span></div>
+</div></footer>
+<script>
+document.querySelectorAll('.links a').forEach(function(a){a.addEventListener('click',function(){document.getElementById('lk').classList.remove('open')})});
+var role='staff',nt=document.getElementById('lgnote');
+document.querySelectorAll('.tabs button').forEach(function(b){b.addEventListener('click',function(){role=b.dataset.r;document.querySelectorAll('.tabs button').forEach(function(x){x.classList.toggle('on',x===b)});document.getElementById('idl').textContent=role==='staff'?'Staff ID or Email':'Student ID or Admission No.';document.getElementById('uid').placeholder=role==='staff'?'Enter your Staff ID':'Enter your Student ID';nt.style.display='none'})});
+document.getElementById('sp').addEventListener('change',function(e){document.getElementById('pw').type=e.target.checked?'text':'password'});
+document.getElementById('lgbtn').addEventListener('click',function(){var u=document.getElementById('uid').value.trim(),p=document.getElementById('pw').value;nt.style.display='block';nt.textContent=(!u||!p)?'Please enter your ID and password.':'The '+role+' portal is not yet connected. Please contact the school office for access.'});
+
+(function(){var f=function(i){return document.getElementById(i)},a=f('eqsend'),er=f('eqerr');
+function build(){var n=f('eq-name').value.trim(),ph=f('eq-phone').value.trim(),c=f('eq-child').value.trim(),ag=f('eq-age').value,t=f('eq-type').value,m=f('eq-msg').value.trim();
+var x='Hello Mater Christi Nursery & Basic School, my name is '+(n||'___')+'. I would like to enquire about admission for my child'+(c?' '+c:'')+(ag?', age '+ag:'')+'. Preferred option: '+t+'.'+(m?' '+m:'')+' You can reach me on '+(ph||'___')+'.';
+a.href='https://wa.me/2349164108484?text='+encodeURIComponent(x)}
+['eq-name','eq-phone','eq-child','eq-age','eq-type','eq-msg'].forEach(function(i){f(i).addEventListener('input',build);f(i).addEventListener('change',build)});
+a.addEventListener('click',function(e){if(!f('eq-name').value.trim()||!f('eq-phone').value.trim()){e.preventDefault();er.style.display='block';er.textContent='Please enter your name and phone number so the school can reply.'}else{er.style.display='none'}});
+f('enqform').addEventListener('submit',function(e){e.preventDefault()});build()})();
+document.getElementById('burger').addEventListener('click',function(){document.getElementById('lk').classList.toggle('open')});
+</script>
+</body>
+</html>
